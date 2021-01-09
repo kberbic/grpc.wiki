@@ -1,1 +1,1 @@
-Welcome to the grpc wiki!
+Simple, fast, and scalable code generator for quickly create an microservice application skeleton.
